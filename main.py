@@ -44,6 +44,15 @@ def close_enough(user_word, expected_word):
 
     return distance <= 2
 
+def practice_point(check : bool, word: str, text_array: list):
+    if check:
+        word = "trudge"
+
+        start_index = text_array.index(word) + 1
+        poem = text_array[start_index:]
+        return poem
+    return text_array
+
 # main section
 def main():
     text_file = read_text_file("poem.txt")
@@ -52,10 +61,7 @@ def main():
     text_array = [word for word in re.split(r'[\s;,!\-\.]+', text_file) if word]
 
     #this is what I already memorized; anything before this word gets excluded from the practice
-    word = "trudge"
-
-    start_index = text_array.index(word) + 1
-    poem = text_array[start_index:]
+    poem = practice_point(False, "trudge", text_array)
 
     # while loop to loop through the inputs of the user and goes until the user finished the poem
     index = 0
