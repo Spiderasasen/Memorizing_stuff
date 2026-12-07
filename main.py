@@ -61,7 +61,7 @@ def main():
     text_array = [word for word in re.split(r'[\s;,!\-\.]+', text_file) if word]
 
     #this is what I already memorized; anything before this word gets excluded from the practice
-    poem = practice_point(True, "hoots", text_array)
+    poem = practice_point(False, "behind", text_array)
 
     # while loop to loop through the inputs of the user and goes until the user finished the poem
     index = 0
